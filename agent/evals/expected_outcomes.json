@@ -1,0 +1,127 @@
+[
+  {
+    "encounter_id": "ENC-0001",
+    "scenario": "clean_diabetes_followup",
+    "expected_outcome": "ready"
+  },
+  {
+    "encounter_id": "ENC-0002",
+    "scenario": "clean_simple_visit",
+    "expected_outcome": "ready"
+  },
+  {
+    "encounter_id": "ENC-0003",
+    "scenario": "clean_uti",
+    "expected_outcome": "ready"
+  },
+  {
+    "encounter_id": "ENC-0004",
+    "scenario": "clean_pneumonia_outpatient",
+    "expected_outcome": "ready"
+  },
+  {
+    "encounter_id": "ENC-0005",
+    "scenario": "clean_checkup",
+    "expected_outcome": "ready"
+  },
+  {
+    "encounter_id": "ENC-0006",
+    "scenario": "mri_without_prior_auth",
+    "expected_outcome": "needs_prior_auth"
+  },
+  {
+    "encounter_id": "ENC-0007",
+    "scenario": "mri_with_prior_auth",
+    "expected_outcome": "ready"
+  },
+  {
+    "encounter_id": "ENC-0008",
+    "scenario": "physio_needs_auth",
+    "expected_outcome": "needs_prior_auth"
+  },
+  {
+    "encounter_id": "ENC-0009",
+    "scenario": "expired_coverage",
+    "expected_outcome": "not_eligible"
+  },
+  {
+    "encounter_id": "ENC-0010",
+    "scenario": "expired_coverage_2",
+    "expected_outcome": "not_eligible"
+  },
+  {
+    "encounter_id": "ENC-0011",
+    "scenario": "cosmetic_excluded",
+    "expected_outcome": "partially_covered"
+  },
+  {
+    "encounter_id": "ENC-0012",
+    "scenario": "optical_excluded_silver",
+    "expected_outcome": "partially_covered"
+  },
+  {
+    "encounter_id": "ENC-0013",
+    "scenario": "dental_excluded_basic",
+    "expected_outcome": "not_covered"
+  },
+  {
+    "encounter_id": "ENC-0014",
+    "scenario": "hba1c_without_diabetes",
+    "expected_outcome": "needs_review"
+  },
+  {
+    "encounter_id": "ENC-0015",
+    "scenario": "mri_for_gastritis",
+    "expected_outcome": "needs_review"
+  },
+  {
+    "encounter_id": "ENC-0016",
+    "scenario": "missing_diagnosis",
+    "expected_outcome": "needs_review"
+  },
+  {
+    "encounter_id": "ENC-0017",
+    "scenario": "acl_surgery_with_auth",
+    "expected_outcome": "ready"
+  },
+  {
+    "encounter_id": "ENC-0018",
+    "scenario": "admission_without_auth",
+    "expected_outcome": "needs_prior_auth"
+  },
+  {
+    "encounter_id": "ENC-0019",
+    "scenario": "exceeds_basic_annual_limit",
+    "expected_outcome": "exceeds_limit"
+  },
+  {
+    "encounter_id": "ENC-0020",
+    "scenario": "advanced_lab_no_auth",
+    "expected_outcome": "needs_prior_auth"
+  },
+  {
+    "encounter_id": "ENC-0021",
+    "scenario": "prior_auth_expired",
+    "expected_outcome": "needs_prior_auth"
+  },
+  {
+    "encounter_id": "ENC-0022",
+    "scenario": "prior_auth_quantity_exceeded",
+    "expected_outcome": "needs_prior_auth"
+  },
+  {
+    "encounter_id": "ENC-0023",
+    "scenario": "service_not_in_prior_auth",
+    "expected_outcome": "needs_prior_auth"
+  },
+  {
+    "encounter_id": "ENC-0024",
+    "scenario": "prior_auth_pending",
+    "expected_outcome": "needs_prior_auth"
+  },
+  {
+    "encounter_id": "ENC-0025",
+    "scenario": "prior_auth_rejected",
+    "expected_outcome": "not_covered"
+  }
+]

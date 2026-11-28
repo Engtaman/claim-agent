@@ -1,0 +1,126 @@
+[
+  {
+    "number": "PA-778812",
+    "patient_id": "PAT-009",
+    "status": "approved",
+    "approved_services": [
+      {
+        "code": "RAD-MRI",
+        "quantity": 1
+      }
+    ],
+    "valid_from": "2026-10-31",
+    "valid_to": "2026-11-30",
+    "payer_note": null
+  },
+  {
+    "number": "PA-112233",
+    "patient_id": "PAT-013",
+    "status": "approved",
+    "approved_services": [
+      {
+        "code": "RAD-MRI",
+        "quantity": 1
+      }
+    ],
+    "valid_from": "2026-11-02",
+    "valid_to": "2026-12-02",
+    "payer_note": null
+  },
+  {
+    "number": "PA-445566",
+    "patient_id": "PAT-017",
+    "status": "approved",
+    "approved_services": [
+      {
+        "code": "SUR-ACL",
+        "quantity": 1
+      },
+      {
+        "code": "ADM-DAY",
+        "quantity": 2
+      }
+    ],
+    "valid_from": "2026-11-13",
+    "valid_to": "2026-12-13",
+    "payer_note": null
+  },
+  {
+    "number": "PA-990011",
+    "patient_id": "PAT-018",
+    "status": "approved",
+    "approved_services": [
+      {
+        "code": "SUR-ACL",
+        "quantity": 1
+      },
+      {
+        "code": "ADM-DAY",
+        "quantity": 1
+      }
+    ],
+    "valid_from": "2026-11-09",
+    "valid_to": "2026-12-09",
+    "payer_note": null
+  },
+  {
+    "number": "PA-220011",
+    "patient_id": "PAT-012",
+    "status": "approved",
+    "approved_services": [
+      {
+        "code": "PHY-SESS",
+        "quantity": 4
+      }
+    ],
+    "valid_from": "2026-10-12",
+    "valid_to": "2026-11-18",
+    "payer_note": null
+  },
+  {
+    "number": "PA-330022",
+    "patient_id": "PAT-017",
+    "status": "approved",
+    "approved_services": [
+      {
+        "code": "PHY-SESS",
+        "quantity": 6
+      }
+    ],
+    "valid_from": "2026-11-11",
+    "valid_to": "2026-12-11",
+    "payer_note": null
+  },
+  {
+    "number": "PA-440033",
+    "patient_id": "PAT-009",
+    "status": "approved",
+    "approved_services": [
+      {
+        "code": "RAD-MRI",
+        "quantity": 1
+      }
+    ],
+    "valid_from": "2026-11-05",
+    "valid_to": "2026-12-05",
+    "payer_note": null
+  },
+  {
+    "number": "PA-550044",
+    "patient_id": "PAT-006",
+    "status": "pended",
+    "approved_services": [],
+    "valid_from": "2026-11-03",
+    "valid_to": "2026-12-03",
+    "payer_note": null
+  },
+  {
+    "number": "PA-660055",
+    "patient_id": "PAT-020",
+    "status": "rejected",
+    "approved_services": [],
+    "valid_from": "2026-11-03",
+    "valid_to": "2026-12-03",
+    "payer_note": "Genetic panel is not medically necessary for this diagnosis"
+  }
+]

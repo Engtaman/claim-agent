@@ -1,0 +1,56 @@
+[
+  {
+    "id": "PLN-GOLD",
+    "payer_id": "PAY-001",
+    "name": "Gold",
+    "copay_percent": 10,
+    "annual_limit": 500000,
+    "prior_auth_categories": [
+      "MRI",
+      "SURGERY",
+      "INPATIENT"
+    ],
+    "excluded_categories": [
+      "COSMETIC"
+    ]
+  },
+  {
+    "id": "PLN-SILVER",
+    "payer_id": "PAY-002",
+    "name": "Silver",
+    "copay_percent": 20,
+    "annual_limit": 150000,
+    "prior_auth_categories": [
+      "MRI",
+      "CT",
+      "SURGERY",
+      "INPATIENT",
+      "PHYSIO",
+      "LAB_ADVANCED"
+    ],
+    "excluded_categories": [
+      "COSMETIC",
+      "OPTICAL"
+    ]
+  },
+  {
+    "id": "PLN-BASIC",
+    "payer_id": "PAY-003",
+    "name": "Basic",
+    "copay_percent": 30,
+    "annual_limit": 50000,
+    "prior_auth_categories": [
+      "MRI",
+      "CT",
+      "SURGERY",
+      "INPATIENT",
+      "PHYSIO",
+      "LAB_ADVANCED"
+    ],
+    "excluded_categories": [
+      "COSMETIC",
+      "OPTICAL",
+      "DENTAL"
+    ]
+  }
+]

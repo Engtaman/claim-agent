@@ -1,0 +1,222 @@
+[
+  {
+    "id": "COV-001",
+    "patient_id": "PAT-001",
+    "payer_id": "PAY-001",
+    "plan_id": "PLN-GOLD",
+    "member_id": "MBR-881177",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 20000
+  },
+  {
+    "id": "COV-002",
+    "patient_id": "PAT-002",
+    "payer_id": "PAY-002",
+    "plan_id": "PLN-SILVER",
+    "member_id": "MBR-883300",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 45000
+  },
+  {
+    "id": "COV-003",
+    "patient_id": "PAT-003",
+    "payer_id": "PAY-003",
+    "plan_id": "PLN-BASIC",
+    "member_id": "MBR-711878",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 45000
+  },
+  {
+    "id": "COV-004",
+    "patient_id": "PAT-004",
+    "payer_id": "PAY-001",
+    "plan_id": "PLN-GOLD",
+    "member_id": "MBR-479580",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 5000
+  },
+  {
+    "id": "COV-005",
+    "patient_id": "PAT-005",
+    "payer_id": "PAY-002",
+    "plan_id": "PLN-SILVER",
+    "member_id": "MBR-245051",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 45000
+  },
+  {
+    "id": "COV-006",
+    "patient_id": "PAT-006",
+    "payer_id": "PAY-003",
+    "plan_id": "PLN-BASIC",
+    "member_id": "MBR-195325",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 0
+  },
+  {
+    "id": "COV-007",
+    "patient_id": "PAT-007",
+    "payer_id": "PAY-001",
+    "plan_id": "PLN-GOLD",
+    "member_id": "MBR-214975",
+    "start_date": "2025-01-01",
+    "end_date": "2025-12-31",
+    "status": "expired",
+    "used_amount_this_year": 0
+  },
+  {
+    "id": "COV-008",
+    "patient_id": "PAT-008",
+    "payer_id": "PAY-002",
+    "plan_id": "PLN-SILVER",
+    "member_id": "MBR-260265",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 5000
+  },
+  {
+    "id": "COV-009",
+    "patient_id": "PAT-009",
+    "payer_id": "PAY-003",
+    "plan_id": "PLN-BASIC",
+    "member_id": "MBR-930555",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 45000
+  },
+  {
+    "id": "COV-010",
+    "patient_id": "PAT-010",
+    "payer_id": "PAY-001",
+    "plan_id": "PLN-GOLD",
+    "member_id": "MBR-725380",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 0
+  },
+  {
+    "id": "COV-011",
+    "patient_id": "PAT-011",
+    "payer_id": "PAY-002",
+    "plan_id": "PLN-SILVER",
+    "member_id": "MBR-503457",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 45000
+  },
+  {
+    "id": "COV-012",
+    "patient_id": "PAT-012",
+    "payer_id": "PAY-003",
+    "plan_id": "PLN-BASIC",
+    "member_id": "MBR-724834",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 45000
+  },
+  {
+    "id": "COV-013",
+    "patient_id": "PAT-013",
+    "payer_id": "PAY-001",
+    "plan_id": "PLN-GOLD",
+    "member_id": "MBR-654816",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 20000
+  },
+  {
+    "id": "COV-014",
+    "patient_id": "PAT-014",
+    "payer_id": "PAY-002",
+    "plan_id": "PLN-SILVER",
+    "member_id": "MBR-680099",
+    "start_date": "2025-01-01",
+    "end_date": "2025-12-31",
+    "status": "expired",
+    "used_amount_this_year": 0
+  },
+  {
+    "id": "COV-015",
+    "patient_id": "PAT-015",
+    "payer_id": "PAY-003",
+    "plan_id": "PLN-BASIC",
+    "member_id": "MBR-112038",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 0
+  },
+  {
+    "id": "COV-016",
+    "patient_id": "PAT-016",
+    "payer_id": "PAY-001",
+    "plan_id": "PLN-GOLD",
+    "member_id": "MBR-814825",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 20000
+  },
+  {
+    "id": "COV-017",
+    "patient_id": "PAT-017",
+    "payer_id": "PAY-002",
+    "plan_id": "PLN-SILVER",
+    "member_id": "MBR-905934",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 20000
+  },
+  {
+    "id": "COV-018",
+    "patient_id": "PAT-018",
+    "payer_id": "PAY-003",
+    "plan_id": "PLN-BASIC",
+    "member_id": "MBR-216970",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 20000
+  },
+  {
+    "id": "COV-019",
+    "patient_id": "PAT-019",
+    "payer_id": "PAY-001",
+    "plan_id": "PLN-GOLD",
+    "member_id": "MBR-555884",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 5000
+  },
+  {
+    "id": "COV-020",
+    "patient_id": "PAT-020",
+    "payer_id": "PAY-002",
+    "plan_id": "PLN-SILVER",
+    "member_id": "MBR-575763",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "status": "active",
+    "used_amount_this_year": 0
+  }
+]

@@ -1,0 +1,863 @@
+[
+  {
+    "id": "ENC-0001",
+    "patient_id": "PAT-001",
+    "type": "outpatient",
+    "department": "Internal Medicine",
+    "date": "2026-11-19",
+    "physician": "Dr. Shawky",
+    "diagnoses": [
+      {
+        "code": "E11.9",
+        "description": "Type 2 diabetes mellitus without complications",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      },
+      {
+        "line": 2,
+        "code": "LAB-HBA1C",
+        "description": "HbA1c test",
+        "category": "LAB",
+        "quantity": 1,
+        "unit_price": 350
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 1150
+  },
+  {
+    "id": "ENC-0002",
+    "patient_id": "PAT-002",
+    "type": "outpatient",
+    "department": "Family Medicine",
+    "date": "2026-11-22",
+    "physician": "Dr. Shawky",
+    "diagnoses": [
+      {
+        "code": "J06.9",
+        "description": "Acute upper respiratory infection, unspecified",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-GP",
+        "description": "General practitioner consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 400
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 400
+  },
+  {
+    "id": "ENC-0003",
+    "patient_id": "PAT-003",
+    "type": "outpatient",
+    "department": "Urology",
+    "date": "2026-11-24",
+    "physician": "Dr. Nabil",
+    "diagnoses": [
+      {
+        "code": "N39.0",
+        "description": "Urinary tract infection, site not specified",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      },
+      {
+        "line": 2,
+        "code": "LAB-URINE",
+        "description": "Urine analysis",
+        "category": "LAB",
+        "quantity": 1,
+        "unit_price": 150
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 950
+  },
+  {
+    "id": "ENC-0004",
+    "patient_id": "PAT-004",
+    "type": "outpatient",
+    "department": "Chest",
+    "date": "2026-11-11",
+    "physician": "Dr. Fouad",
+    "diagnoses": [
+      {
+        "code": "J18.9",
+        "description": "Pneumonia, unspecified organism",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      },
+      {
+        "line": 2,
+        "code": "RAD-XRAY",
+        "description": "Chest X-ray",
+        "category": "XRAY",
+        "quantity": 1,
+        "unit_price": 500
+      },
+      {
+        "line": 3,
+        "code": "LAB-CBC",
+        "description": "Complete blood count",
+        "category": "LAB",
+        "quantity": 1,
+        "unit_price": 250
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 1550
+  },
+  {
+    "id": "ENC-0005",
+    "patient_id": "PAT-005",
+    "type": "outpatient",
+    "department": "Family Medicine",
+    "date": "2026-11-21",
+    "physician": "Dr. Mansour",
+    "diagnoses": [
+      {
+        "code": "Z00.00",
+        "description": "General adult medical examination without abnormal findings",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-GP",
+        "description": "General practitioner consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 400
+      },
+      {
+        "line": 2,
+        "code": "LAB-CBC",
+        "description": "Complete blood count",
+        "category": "LAB",
+        "quantity": 1,
+        "unit_price": 250
+      },
+      {
+        "line": 3,
+        "code": "LAB-URINE",
+        "description": "Urine analysis",
+        "category": "LAB",
+        "quantity": 1,
+        "unit_price": 150
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 800
+  },
+  {
+    "id": "ENC-0006",
+    "patient_id": "PAT-006",
+    "type": "outpatient",
+    "department": "Orthopedics",
+    "date": "2026-11-16",
+    "physician": "Dr. Mansour",
+    "diagnoses": [
+      {
+        "code": "S83.511A",
+        "description": "Sprain of anterior cruciate ligament of right knee, initial encounter",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      },
+      {
+        "line": 2,
+        "code": "RAD-MRI",
+        "description": "MRI knee",
+        "category": "MRI",
+        "quantity": 1,
+        "unit_price": 6000
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 6800
+  },
+  {
+    "id": "ENC-0007",
+    "patient_id": "PAT-009",
+    "type": "outpatient",
+    "department": "Orthopedics",
+    "date": "2026-11-10",
+    "physician": "Dr. Shawky",
+    "diagnoses": [
+      {
+        "code": "S83.511A",
+        "description": "Sprain of anterior cruciate ligament of right knee, initial encounter",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      },
+      {
+        "line": 2,
+        "code": "RAD-MRI",
+        "description": "MRI knee",
+        "category": "MRI",
+        "quantity": 1,
+        "unit_price": 6000
+      }
+    ],
+    "prior_authorization_number": "PA-778812",
+    "total_amount": 6800
+  },
+  {
+    "id": "ENC-0008",
+    "patient_id": "PAT-012",
+    "type": "outpatient",
+    "department": "Physiotherapy",
+    "date": "2026-11-27",
+    "physician": "Dr. Fouad",
+    "diagnoses": [
+      {
+        "code": "M54.50",
+        "description": "Low back pain, unspecified",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "PHY-SESS",
+        "description": "Physiotherapy session",
+        "category": "PHYSIO",
+        "quantity": 1,
+        "unit_price": 600
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 600
+  },
+  {
+    "id": "ENC-0009",
+    "patient_id": "PAT-007",
+    "type": "outpatient",
+    "department": "Family Medicine",
+    "date": "2026-11-17",
+    "physician": "Dr. Lotfy",
+    "diagnoses": [
+      {
+        "code": "J06.9",
+        "description": "Acute upper respiratory infection, unspecified",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-GP",
+        "description": "General practitioner consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 400
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 400
+  },
+  {
+    "id": "ENC-0010",
+    "patient_id": "PAT-014",
+    "type": "outpatient",
+    "department": "Internal Medicine",
+    "date": "2026-11-27",
+    "physician": "Dr. Saad",
+    "diagnoses": [
+      {
+        "code": "I10",
+        "description": "Essential (primary) hypertension",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 800
+  },
+  {
+    "id": "ENC-0011",
+    "patient_id": "PAT-008",
+    "type": "outpatient",
+    "department": "Dermatology",
+    "date": "2026-11-16",
+    "physician": "Dr. Nabil",
+    "diagnoses": [
+      {
+        "code": "L70.0",
+        "description": "Acne vulgaris",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      },
+      {
+        "line": 2,
+        "code": "COS-PEEL",
+        "description": "Chemical peel (cosmetic)",
+        "category": "COSMETIC",
+        "quantity": 1,
+        "unit_price": 2500
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 3300
+  },
+  {
+    "id": "ENC-0012",
+    "patient_id": "PAT-011",
+    "type": "outpatient",
+    "department": "Ophthalmology",
+    "date": "2026-11-20",
+    "physician": "Dr. Fahmy",
+    "diagnoses": [
+      {
+        "code": "H52.4",
+        "description": "Presbyopia",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      },
+      {
+        "line": 2,
+        "code": "OPT-GLASS",
+        "description": "Prescription eyeglasses",
+        "category": "OPTICAL",
+        "quantity": 1,
+        "unit_price": 1800
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 2600
+  },
+  {
+    "id": "ENC-0013",
+    "patient_id": "PAT-015",
+    "type": "outpatient",
+    "department": "Dental",
+    "date": "2026-11-20",
+    "physician": "Dr. Fouad",
+    "diagnoses": [
+      {
+        "code": "K02.9",
+        "description": "Dental caries, unspecified",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "DEN-FILL",
+        "description": "Dental filling",
+        "category": "DENTAL",
+        "quantity": 1,
+        "unit_price": 900
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 900
+  },
+  {
+    "id": "ENC-0014",
+    "patient_id": "PAT-010",
+    "type": "outpatient",
+    "department": "Family Medicine",
+    "date": "2026-11-25",
+    "physician": "Dr. Saad",
+    "diagnoses": [
+      {
+        "code": "J06.9",
+        "description": "Acute upper respiratory infection, unspecified",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-GP",
+        "description": "General practitioner consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 400
+      },
+      {
+        "line": 2,
+        "code": "LAB-HBA1C",
+        "description": "HbA1c test",
+        "category": "LAB",
+        "quantity": 1,
+        "unit_price": 350
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 750
+  },
+  {
+    "id": "ENC-0015",
+    "patient_id": "PAT-013",
+    "type": "outpatient",
+    "department": "Internal Medicine",
+    "date": "2026-11-12",
+    "physician": "Dr. Saad",
+    "diagnoses": [
+      {
+        "code": "K29.70",
+        "description": "Gastritis, unspecified, without bleeding",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      },
+      {
+        "line": 2,
+        "code": "RAD-MRI",
+        "description": "MRI knee",
+        "category": "MRI",
+        "quantity": 1,
+        "unit_price": 6000
+      }
+    ],
+    "prior_authorization_number": "PA-112233",
+    "total_amount": 6800
+  },
+  {
+    "id": "ENC-0016",
+    "patient_id": "PAT-016",
+    "type": "outpatient",
+    "department": "Family Medicine",
+    "date": "2026-11-10",
+    "physician": "Dr. Mansour",
+    "diagnoses": [],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-GP",
+        "description": "General practitioner consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 400
+      },
+      {
+        "line": 2,
+        "code": "LAB-CBC",
+        "description": "Complete blood count",
+        "category": "LAB",
+        "quantity": 1,
+        "unit_price": 250
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 650
+  },
+  {
+    "id": "ENC-0017",
+    "patient_id": "PAT-017",
+    "type": "inpatient",
+    "department": "Orthopedics",
+    "date": "2026-11-23",
+    "physician": "Dr. Lotfy",
+    "diagnoses": [
+      {
+        "code": "S83.511A",
+        "description": "Sprain of anterior cruciate ligament of right knee, initial encounter",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "SUR-ACL",
+        "description": "ACL reconstruction surgery",
+        "category": "SURGERY",
+        "quantity": 1,
+        "unit_price": 85000
+      },
+      {
+        "line": 2,
+        "code": "ADM-DAY",
+        "description": "Inpatient day (ward)",
+        "category": "INPATIENT",
+        "quantity": 1,
+        "unit_price": 4000
+      },
+      {
+        "line": 3,
+        "code": "ADM-DAY",
+        "description": "Inpatient day (ward)",
+        "category": "INPATIENT",
+        "quantity": 1,
+        "unit_price": 4000
+      }
+    ],
+    "prior_authorization_number": "PA-445566",
+    "total_amount": 93000
+  },
+  {
+    "id": "ENC-0018",
+    "patient_id": "PAT-019",
+    "type": "inpatient",
+    "department": "Chest",
+    "date": "2026-11-10",
+    "physician": "Dr. Mansour",
+    "diagnoses": [
+      {
+        "code": "J18.9",
+        "description": "Pneumonia, unspecified organism",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "ADM-DAY",
+        "description": "Inpatient day (ward)",
+        "category": "INPATIENT",
+        "quantity": 1,
+        "unit_price": 4000
+      },
+      {
+        "line": 2,
+        "code": "ADM-DAY",
+        "description": "Inpatient day (ward)",
+        "category": "INPATIENT",
+        "quantity": 1,
+        "unit_price": 4000
+      },
+      {
+        "line": 3,
+        "code": "ADM-DAY",
+        "description": "Inpatient day (ward)",
+        "category": "INPATIENT",
+        "quantity": 1,
+        "unit_price": 4000
+      },
+      {
+        "line": 4,
+        "code": "RAD-XRAY",
+        "description": "Chest X-ray",
+        "category": "XRAY",
+        "quantity": 1,
+        "unit_price": 500
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 12500
+  },
+  {
+    "id": "ENC-0019",
+    "patient_id": "PAT-018",
+    "type": "inpatient",
+    "department": "Orthopedics",
+    "date": "2026-11-19",
+    "physician": "Dr. Shawky",
+    "diagnoses": [
+      {
+        "code": "S83.511A",
+        "description": "Sprain of anterior cruciate ligament of right knee, initial encounter",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "SUR-ACL",
+        "description": "ACL reconstruction surgery",
+        "category": "SURGERY",
+        "quantity": 1,
+        "unit_price": 85000
+      },
+      {
+        "line": 2,
+        "code": "ADM-DAY",
+        "description": "Inpatient day (ward)",
+        "category": "INPATIENT",
+        "quantity": 1,
+        "unit_price": 4000
+      }
+    ],
+    "prior_authorization_number": "PA-990011",
+    "total_amount": 89000
+  },
+  {
+    "id": "ENC-0020",
+    "patient_id": "PAT-020",
+    "type": "outpatient",
+    "department": "Genetics",
+    "date": "2026-11-08",
+    "physician": "Dr. Hamdy",
+    "diagnoses": [
+      {
+        "code": "E11.9",
+        "description": "Type 2 diabetes mellitus without complications",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      },
+      {
+        "line": 2,
+        "code": "LAB-GENE",
+        "description": "Genetic panel",
+        "category": "LAB_ADVANCED",
+        "quantity": 1,
+        "unit_price": 9000
+      }
+    ],
+    "prior_authorization_number": null,
+    "total_amount": 9800
+  },
+  {
+    "id": "ENC-0021",
+    "patient_id": "PAT-012",
+    "type": "outpatient",
+    "department": "Physiotherapy",
+    "date": "2026-11-21",
+    "physician": "Dr. Shawky",
+    "diagnoses": [
+      {
+        "code": "M54.50",
+        "description": "Low back pain, unspecified",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "PHY-SESS",
+        "description": "Physiotherapy session",
+        "category": "PHYSIO",
+        "quantity": 4,
+        "unit_price": 600
+      }
+    ],
+    "prior_authorization_number": "PA-220011",
+    "total_amount": 2400
+  },
+  {
+    "id": "ENC-0022",
+    "patient_id": "PAT-017",
+    "type": "outpatient",
+    "department": "Physiotherapy",
+    "date": "2026-11-21",
+    "physician": "Dr. Nabil",
+    "diagnoses": [
+      {
+        "code": "S83.511A",
+        "description": "Sprain of anterior cruciate ligament of right knee, initial encounter",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "PHY-SESS",
+        "description": "Physiotherapy session",
+        "category": "PHYSIO",
+        "quantity": 10,
+        "unit_price": 600
+      }
+    ],
+    "prior_authorization_number": "PA-330022",
+    "total_amount": 6000
+  },
+  {
+    "id": "ENC-0023",
+    "patient_id": "PAT-009",
+    "type": "outpatient",
+    "department": "Orthopedics",
+    "date": "2026-11-15",
+    "physician": "Dr. Ragab",
+    "diagnoses": [
+      {
+        "code": "S83.511A",
+        "description": "Sprain of anterior cruciate ligament of right knee, initial encounter",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      },
+      {
+        "line": 2,
+        "code": "RAD-MRI",
+        "description": "MRI knee",
+        "category": "MRI",
+        "quantity": 1,
+        "unit_price": 6000
+      },
+      {
+        "line": 3,
+        "code": "RAD-CT",
+        "description": "CT scan",
+        "category": "CT",
+        "quantity": 1,
+        "unit_price": 3500
+      }
+    ],
+    "prior_authorization_number": "PA-440033",
+    "total_amount": 10300
+  },
+  {
+    "id": "ENC-0024",
+    "patient_id": "PAT-006",
+    "type": "inpatient",
+    "department": "Orthopedics",
+    "date": "2026-11-13",
+    "physician": "Dr. Shawky",
+    "diagnoses": [
+      {
+        "code": "S83.511A",
+        "description": "Sprain of anterior cruciate ligament of right knee, initial encounter",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "SUR-ACL",
+        "description": "ACL reconstruction surgery",
+        "category": "SURGERY",
+        "quantity": 1,
+        "unit_price": 85000
+      },
+      {
+        "line": 2,
+        "code": "ADM-DAY",
+        "description": "Inpatient day (ward)",
+        "category": "INPATIENT",
+        "quantity": 1,
+        "unit_price": 4000
+      }
+    ],
+    "prior_authorization_number": "PA-550044",
+    "total_amount": 89000
+  },
+  {
+    "id": "ENC-0025",
+    "patient_id": "PAT-020",
+    "type": "outpatient",
+    "department": "Genetics",
+    "date": "2026-11-13",
+    "physician": "Dr. Saad",
+    "diagnoses": [
+      {
+        "code": "E11.9",
+        "description": "Type 2 diabetes mellitus without complications",
+        "primary": true
+      }
+    ],
+    "services": [
+      {
+        "line": 1,
+        "code": "CONS-SPEC",
+        "description": "Specialist consultation",
+        "category": "CONSULTATION",
+        "quantity": 1,
+        "unit_price": 800
+      },
+      {
+        "line": 2,
+        "code": "LAB-GENE",
+        "description": "Genetic panel",
+        "category": "LAB_ADVANCED",
+        "quantity": 1,
+        "unit_price": 9000
+      }
+    ],
+    "prior_authorization_number": "PA-660055",
+    "total_amount": 9800
+  }
+]

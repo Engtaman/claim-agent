@@ -1,0 +1,172 @@
+{
+  "services": [
+    {
+      "code": "CONS-GP",
+      "description": "General practitioner consultation",
+      "category": "CONSULTATION",
+      "unit_price": 400
+    },
+    {
+      "code": "CONS-SPEC",
+      "description": "Specialist consultation",
+      "category": "CONSULTATION",
+      "unit_price": 800
+    },
+    {
+      "code": "LAB-CBC",
+      "description": "Complete blood count",
+      "category": "LAB",
+      "unit_price": 250
+    },
+    {
+      "code": "LAB-HBA1C",
+      "description": "HbA1c test",
+      "category": "LAB",
+      "unit_price": 350
+    },
+    {
+      "code": "LAB-URINE",
+      "description": "Urine analysis",
+      "category": "LAB",
+      "unit_price": 150
+    },
+    {
+      "code": "LAB-GENE",
+      "description": "Genetic panel",
+      "category": "LAB_ADVANCED",
+      "unit_price": 9000
+    },
+    {
+      "code": "RAD-XRAY",
+      "description": "Chest X-ray",
+      "category": "XRAY",
+      "unit_price": 500
+    },
+    {
+      "code": "RAD-CT",
+      "description": "CT scan",
+      "category": "CT",
+      "unit_price": 3500
+    },
+    {
+      "code": "RAD-MRI",
+      "description": "MRI knee",
+      "category": "MRI",
+      "unit_price": 6000
+    },
+    {
+      "code": "PHY-SESS",
+      "description": "Physiotherapy session",
+      "category": "PHYSIO",
+      "unit_price": 600
+    },
+    {
+      "code": "SUR-ACL",
+      "description": "ACL reconstruction surgery",
+      "category": "SURGERY",
+      "unit_price": 85000
+    },
+    {
+      "code": "ADM-DAY",
+      "description": "Inpatient day (ward)",
+      "category": "INPATIENT",
+      "unit_price": 4000
+    },
+    {
+      "code": "COS-PEEL",
+      "description": "Chemical peel (cosmetic)",
+      "category": "COSMETIC",
+      "unit_price": 2500
+    },
+    {
+      "code": "OPT-GLASS",
+      "description": "Prescription eyeglasses",
+      "category": "OPTICAL",
+      "unit_price": 1800
+    },
+    {
+      "code": "DEN-FILL",
+      "description": "Dental filling",
+      "category": "DENTAL",
+      "unit_price": 900
+    }
+  ],
+  "diagnoses": [
+    {
+      "code": "J06.9",
+      "description": "Acute upper respiratory infection, unspecified"
+    },
+    {
+      "code": "E11.9",
+      "description": "Type 2 diabetes mellitus without complications"
+    },
+    {
+      "code": "I10",
+      "description": "Essential (primary) hypertension"
+    },
+    {
+      "code": "M54.50",
+      "description": "Low back pain, unspecified"
+    },
+    {
+      "code": "K29.70",
+      "description": "Gastritis, unspecified, without bleeding"
+    },
+    {
+      "code": "J18.9",
+      "description": "Pneumonia, unspecified organism"
+    },
+    {
+      "code": "N39.0",
+      "description": "Urinary tract infection, site not specified"
+    },
+    {
+      "code": "S83.511A",
+      "description": "Sprain of anterior cruciate ligament of right knee, initial encounter"
+    },
+    {
+      "code": "L70.0",
+      "description": "Acne vulgaris"
+    },
+    {
+      "code": "H52.4",
+      "description": "Presbyopia"
+    },
+    {
+      "code": "K02.9",
+      "description": "Dental caries, unspecified"
+    },
+    {
+      "code": "Z00.00",
+      "description": "General adult medical examination without abnormal findings"
+    }
+  ],
+  "service_diagnosis_rules": {
+    "LAB-HBA1C": [
+      "E11.9"
+    ],
+    "RAD-MRI": [
+      "S83.511A",
+      "M54.50"
+    ],
+    "SUR-ACL": [
+      "S83.511A"
+    ],
+    "PHY-SESS": [
+      "S83.511A",
+      "M54.50"
+    ],
+    "RAD-XRAY": [
+      "J18.9",
+      "J06.9"
+    ],
+    "LAB-URINE": [
+      "N39.0",
+      "Z00.00"
+    ],
+    "ADM-DAY": [
+      "J18.9",
+      "S83.511A"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "PAY-001",
+    "name": "Nile Health Insurance",
+    "country": "EG"
+  },
+  {
+    "id": "PAY-002",
+    "name": "Delta Care",
+    "country": "EG"
+  },
+  {
+    "id": "PAY-003",
+    "name": "Red Sea Mutual",
+    "country": "SA"
+  }
+]
