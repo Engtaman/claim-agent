@@ -1,0 +1,28 @@
+@base = http://localhost:5101
+
+### Health
+GET {{base}}/health
+
+### A clean encounter
+GET {{base}}/encounters/ENC-0001
+
+### MRI without prior authorization
+GET {{base}}/encounters/ENC-0006
+
+### Eligibility: active coverage
+GET {{base}}/patients/PAT-001/eligibility?serviceDate=2026-11-20
+
+### Eligibility: expired coverage
+GET {{base}}/patients/PAT-007/eligibility?serviceDate=2026-11-20
+
+### Plan rules
+GET {{base}}/insurance/plans/PLN-BASIC
+
+### Expired prior authorization
+GET {{base}}/insurance/prior-authorizations/PA-220011
+
+### Submit a claim (mock)
+POST {{base}}/claims
+Content-Type: application/json
+
+{ "encounter_id": "ENC-0001", "claim": { "note": "test" } }

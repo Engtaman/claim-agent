@@ -1,4 +1,4 @@
-# Claim Agent
+﻿# Claim Agent
 
 AI agent that prepares and validates healthcare insurance claims, built with **LangGraph**, a **.NET 8 MCP server**, **RAG** and **FHIR**, with **human approval**, **guardrails** and **Langfuse** tracing.
 
@@ -10,7 +10,7 @@ Given a patient encounter, the agent:
 
 1. Loads the encounter (diagnoses, procedures, medications) from a hospital system (HIS).
 2. Checks the patient's insurance eligibility.
-3. Retrieves the relevant payer policies (RAG) — prior authorization, coverage, limits.
+3. Retrieves the relevant payer policies (RAG) â€” prior authorization, coverage, limits.
 4. Validates the claim and explains any issues before submission.
 5. Builds a **FHIR R4 Claim**.
 6. **Pauses for human approval.**
@@ -20,12 +20,12 @@ Given a patient encounter, the agent:
 
 ```
  approval-ui (Vue 3)                 Langfuse (tracing)
-        │                                    ▲
-        ▼                                    │
- agent (Python · LangGraph · FastAPI) ───────┘──► RAG: payer policies (Chroma)
-        │  tool calls over MCP
-        ▼
- mcp-server (.NET 8) ──► his-mock-api (.NET 8 · synthetic data)
+        â”‚                                    â–²
+        â–¼                                    â”‚
+ agent (Python Â· LangGraph Â· FastAPI) â”€â”€â”€â”€â”€â”€â”€â”˜â”€â”€â–º RAG: payer policies (Chroma)
+        â”‚  tool calls over MCP
+        â–¼
+ mcp-server (.NET 8) â”€â”€â–º his-mock-api (.NET 8 Â· synthetic data)
 ```
 
 | Folder | Tech | Purpose |
@@ -34,8 +34,8 @@ Given a patient encounter, the agent:
 | `mcp-server/` | .NET 8 | Exposes HIS capabilities as MCP tools |
 | `agent/` | Python 3.12, LangGraph, FastAPI | The claim preparation agent |
 | `approval-ui/` | Vue 3 + TypeScript | Human approval queue |
-| `data/` | — | Synthetic encounters and payer policies |
-| `docs/` | — | Architecture decision records (ADRs) and diagrams |
+| `data/` | â€” | Synthetic encounters and payer policies |
+| `docs/` | â€” | Architecture decision records (ADRs) and diagrams |
 
 ## Tech stack
 
@@ -49,21 +49,32 @@ Given a patient encounter, the agent:
 
 ## Roadmap
 
-- [x] Phase 0 — Project setup
-- [ ] Phase 1 — Mock HIS API (.NET)
-- [ ] Phase 2 — First LangGraph agent
-- [ ] Phase 3 — MCP server (.NET)
-- [ ] Phase 4 — RAG on payer policies
-- [ ] Phase 5 — Human-in-the-loop, FHIR Claim, approval UI
-- [ ] Phase 6 — Langfuse observability
-- [ ] Phase 7 — Guardrails (PII, prompt injection, least privilege)
-- [ ] Phase 8 — Evals (golden dataset, LLM-as-judge)
-- [ ] Phase 9 — Docs, demo video
+- [x] Phase 0 â€” Project setup
+- [ ] Phase 1 â€” Mock HIS API (.NET)
+- [ ] Phase 2 â€” First LangGraph agent
+- [ ] Phase 3 â€” MCP server (.NET)
+- [ ] Phase 4 â€” RAG on payer policies
+- [ ] Phase 5 â€” Human-in-the-loop, FHIR Claim, approval UI
+- [ ] Phase 6 â€” Langfuse observability
+- [ ] Phase 7 â€” Guardrails (PII, prompt injection, least privilege)
+- [ ] Phase 8 â€” Evals (golden dataset, LLM-as-judge)
+- [ ] Phase 9 â€” Docs, demo video
 
 ## Getting started
 
-_Coming in Phase 1._
+Prerequisites: .NET 8 SDK, Python 3.12.
+
+```powershell
+# 1) Generate the synthetic data
+python data/scripts/generate_synthetic.py
+
+# 2) Run the mock HIS API  ->  http://localhost:5101/swagger
+cd his-mock-api/HisMockApi
+dotnet run
+```
 
 ## License
 
 MIT
+
+
